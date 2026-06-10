@@ -7,15 +7,15 @@
        xmlns:tx="http://www.springframework.org/schema/tx"
        xmlns:task="http://www.springframework.org/schema/task"
        xsi:schemaLocation="http://www.springframework.org/schema/beans
-        http://www.springframework.org/schema/beans/spring-beans-4.2.xsd
+        http://www.springframework.org/schema/beans/spring-beans.xsd
         http://www.springframework.org/schema/mvc
-        http://www.springframework.org/schema/mvc/spring-mvc-4.2.xsd
+        http://www.springframework.org/schema/mvc/spring-mvc.xsd
         http://www.springframework.org/schema/context
         http://www.springframework.org/schema/context/spring-context.xsd
         http://www.springframework.org/schema/task
-        http://www.springframework.org/schema/task/spring-task-3.2.xsd
+        http://www.springframework.org/schema/task/spring-task.xsd
         http://www.springframework.org/schema/aop
-        http://www.springframework.org/schema/aop/spring-aop-4.2.xsd
+        http://www.springframework.org/schema/aop/spring-aop.xsd
         http://www.springframework.org/schema/tx
         http://www.springframework.org/schema/tx/spring-tx.xsd">
 
@@ -46,6 +46,8 @@
 
     <!-- 静态资源映射 -->
     <mvc:resources mapping="/assets/**" location="/assets/"></mvc:resources>
+    <!-- 用户上传图片映射：指向磁盘上的 uploads 文件夹（绝对路径） -->
+    <mvc:resources mapping="/uploads/**" location="file:/Users/c/Downloads/毕设/曹荣荣/rental/uploads/"></mvc:resources>
 
     <mvc:interceptors>
         <!--     管理员拦截器   -->
